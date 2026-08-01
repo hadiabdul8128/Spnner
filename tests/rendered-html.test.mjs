@@ -49,6 +49,8 @@ test("keeps owner variations out of the spectator interface", async () => {
   ]);
 
   assert.match(component, /event\.altKey && event\.shiftKey/);
+  assert.match(component, /event\.code === "KeyS"/);
+  assert.doesNotMatch(component, /event\.key\.toLowerCase\(\) === "s"/);
   assert.match(component, /clickCount\.current >= 5/);
   assert.match(component, /setTimeout\(\(\) => setOwnerOpen\(true\), 1200\)/);
   assert.match(component, /className="sr-only"/);

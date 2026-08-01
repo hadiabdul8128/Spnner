@@ -10,7 +10,8 @@ history of recent results.
 Outcome and appearance variations stay out of the spectator-facing interface.
 Open the private setup panel in either of these ways:
 
-- Press `Alt` + `Shift` + `S`.
+- On Mac, press `Option` + `Shift` + `S`. On Windows, press
+  `Alt` + `Shift` + `S`.
 - Click the **Spin the Wheel** title five times quickly, or press and hold it on
   a touch device.
 

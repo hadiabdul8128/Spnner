@@ -150,7 +150,7 @@ export function WheelStudio() {
 
   useEffect(() => {
     const revealOwnerControls = (event: KeyboardEvent) => {
-      if (event.altKey && event.shiftKey && event.key.toLowerCase() === "s") {
+      if (event.altKey && event.shiftKey && event.code === "KeyS") {
         event.preventDefault();
         setOwnerOpen(true);
       }
@@ -741,7 +741,7 @@ export function WheelStudio() {
             </div>
 
             <div className="owner-footer">
-              <p>Shortcut: <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd></p>
+              <p>Shortcut: <kbd>Option/Alt</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd></p>
               <button className="primary-button" type="button" onClick={() => setOwnerOpen(false)}>Done</button>
             </div>
           </section>
